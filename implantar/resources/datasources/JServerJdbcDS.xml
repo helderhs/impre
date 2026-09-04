@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jdbcDataSource>
+    <folder>/datasources</folder>
+    <name>JServerJdbcDS</name>
+    <version>0</version>
+    <label>JServer Jdbc Data Source</label>
+    <description>JServer Jdbc Data Source</description>
+    <creationDate>2020-05-19T12:06:12.339-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.339-03:00</updateDate>
+    <driver>org.postgresql.Driver</driver>
+    <connectionUrl>jdbc:postgresql://localhost:5432/sugarcrm</connectionUrl>
+    <connectionUser>jasperdb</connectionUser>
+    <connectionPassword>password</connectionPassword>
+</jdbcDataSource>

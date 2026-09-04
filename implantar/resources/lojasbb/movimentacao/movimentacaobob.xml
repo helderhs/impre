@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/movimentacao</folder>
+    <name>movimentacaobob</name>
+    <version>2</version>
+    <label>movimentacaobob</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:15.145-03:00</creationDate>
+    <updateDate>2021-01-21T11:59:42.674-02:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="movimentacaobob_.data" xsi:type="fileResource">
+            <folder>/lojasbb/movimentacao/movimentacaobob_files</folder>
+            <name>movimentacaobob_</name>
+            <version>2</version>
+            <label>movimentacaobob</label>
+            <creationDate>2020-05-19T12:06:15.145-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:15.145-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/movimentacao/movimentacaobob_files</folder>
+            <name>codigo</name>
+            <version>2</version>
+            <label>codigo</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:15.145-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:15.145-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/movimentacao/movimentacaobob_files/codigo_files</folder>
+                    <name>codigo</name>
+                    <version>0</version>
+                    <label>codigo</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:15.145-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:15.145-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jdbcDataSource>
+    <folder>/analysis/datasources</folder>
+    <name>FoodmartDataSource</name>
+    <version>0</version>
+    <label>Foodmart Data Source</label>
+    <description>Foodmart Data Source</description>
+    <creationDate>2020-05-19T12:06:13.061-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.061-03:00</updateDate>
+    <driver>org.postgresql.Driver</driver>
+    <connectionUrl>jdbc:postgresql://localhost:5432/foodmart</connectionUrl>
+    <connectionUser>jasperdb</connectionUser>
+    <connectionPassword>password</connectionPassword>
+</jdbcDataSource>

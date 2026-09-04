@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<user>
+    <username>joeuser</username>
+    <fullName>Joe User</fullName>
+    <password>joeuser</password>
+    <externallyDefined>false</externallyDefined>
+    <enabled>true</enabled>
+    <role>ROLE_USER</role>
+    <previousPasswordChangeTime>2011-11-28T21:25:43.388-02:00</previousPasswordChangeTime>
+</user>

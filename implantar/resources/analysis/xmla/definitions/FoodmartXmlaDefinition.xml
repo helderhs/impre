@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mondrianXmlaDefinition>
+    <folder>/analysis/xmla/definitions</folder>
+    <name>FoodmartXmlaDefinition</name>
+    <version>0</version>
+    <label>Foodmart Mondrian XMLA definition</label>
+    <description>Foodmart Mondrian XMLA definition</description>
+    <creationDate>2020-05-19T12:06:16.423-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:16.423-03:00</updateDate>
+    <catalog>Foodmart</catalog>
+    <mondrianConnection>
+        <uri>/analysis/connections/Foodmart</uri>
+    </mondrianConnection>
+</mondrianXmlaDefinition>

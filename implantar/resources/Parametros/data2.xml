@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inputControl>
+    <folder>/Parametros</folder>
+    <name>data2</name>
+    <version>0</version>
+    <label>data2</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.658-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.658-03:00</updateDate>
+    <type>2</type>
+    <mandatory>false</mandatory>
+    <readOnly>false</readOnly>
+    <visible>true</visible>
+    <dataType>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="dataType">
+            <folder>/Parametros/data2_files</folder>
+            <name>data2</name>
+            <version>0</version>
+            <label>data2</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:12.658-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:12.658-03:00</updateDate>
+            <type>3</type>
+            <regularExpr></regularExpr>
+            <strictMin>false</strictMin>
+            <strictMax>false</strictMax>
+        </localResource>
+    </dataType>
+</inputControl>

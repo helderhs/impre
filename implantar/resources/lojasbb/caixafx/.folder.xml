@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>caixafx</name>
+    <label>caixafx</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.839-03:00</creationDate>
+    <updateDate>2012-10-31T11:26:17.854-02:00</updateDate>
+    <resource>fechamentocx</resource>
+    <resource>fechamentocxres</resource>
+    <resource>fechamentocxresdeb</resource>
+    <resource>fechamentocxsemcartao</resource>
+    <resource>teste</resource>
+</folder>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/contaspagar</folder>
+    <name>ContasPagarFor</name>
+    <version>0</version>
+    <label>ContasPagarFor</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:14.376-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:14.376-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="ContasPagarFor_.data" xsi:type="fileResource">
+            <folder>/lojasbb/contaspagar/ContasPagarFor_files</folder>
+            <name>ContasPagarFor_</name>
+            <version>0</version>
+            <label>ContasPagarFor</label>
+            <creationDate>2020-05-19T12:06:14.376-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.376-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <uri>/Parametros/codloja</uri>
+    </inputControl>
+    <inputControl>
+        <uri>/Parametros/data1</uri>
+    </inputControl>
+    <inputControl>
+        <uri>/Parametros/data2</uri>
+    </inputControl>
+    <inputControl>
+        <uri>/Parametros/nomeloja</uri>
+    </inputControl>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/contaspagar/ContasPagarFor_files</folder>
+            <name>codfor</name>
+            <version>0</version>
+            <label>codfor</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:14.376-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.376-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/contaspagar/ContasPagarFor_files/codfor_files</folder>
+                    <name>codfor</name>
+                    <version>0</version>
+                    <label>codfor</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:14.376-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:14.376-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

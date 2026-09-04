@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <name>/</name>
+    <label>root</label>
+    <description>Root of the folder hierarchy</description>
+    <creationDate>2020-05-19T11:59:58.280-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:25.981-02:00</updateDate>
+    <folder>analysis</folder>
+    <folder>BANCO</folder>
+    <folder>ContentFiles</folder>
+    <folder>datasources</folder>
+    <folder>datatypes</folder>
+    <folder>images</folder>
+    <folder>lojasbb</folder>
+    <folder>Parametros</folder>
+    <folder>reports</folder>
+    <folder>themes</folder>
+    <permission>
+        <permissionMask>1</permissionMask>
+        <recipient recipientType="role">ROLE_ADMINISTRATOR</recipient>
+    </permission>
+    <permission>
+        <permissionMask>2</permissionMask>
+        <recipient recipientType="role">ROLE_USER</recipient>
+    </permission>
+</folder>

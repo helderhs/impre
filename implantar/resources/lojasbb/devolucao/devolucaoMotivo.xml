@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/devolucao</folder>
+    <name>devolucaoMotivo</name>
+    <version>0</version>
+    <label>devolucaoMotivo</label>
+    <description></description>
+    <creationDate>2021-07-28T09:53:32.647-03:00</creationDate>
+    <updateDate>2021-07-28T09:53:32.647-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="devolucaoMotivo_.data" xsi:type="fileResource">
+            <folder>/lojasbb/devolucao/devolucaoMotivo_files</folder>
+            <name>devolucaoMotivo_</name>
+            <version>0</version>
+            <label>devolucaoMotivo</label>
+            <creationDate>2021-07-28T09:53:32.647-03:00</creationDate>
+            <updateDate>2021-07-28T09:53:32.647-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <uri>/Parametros/data1</uri>
+    </inputControl>
+    <inputControl>
+        <uri>/Parametros/data2</uri>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>devolucao</name>
+    <label>devolucao</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.990-03:00</creationDate>
+    <updateDate>2012-07-11T16:17:13.039-03:00</updateDate>
+    <resource>devolucao</resource>
+    <resource>devolucaobob</resource>
+    <resource>devolucaoMotivo</resource>
+    <resource>devolucaoMotivoLJ</resource>
+</folder>

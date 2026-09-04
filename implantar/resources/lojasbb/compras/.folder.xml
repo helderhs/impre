@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>compras</name>
+    <label>compras</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.918-03:00</creationDate>
+    <updateDate>2012-08-10T15:22:07.720-03:00</updateDate>
+    <resource>CompraFornecedor</resource>
+    <resource>compraGrupo</resource>
+</folder>

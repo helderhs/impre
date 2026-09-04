@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Recibovd_subreport1" language="groovy" pageWidth="400" pageHeight="802" columnWidth="360" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" isIgnorePagination="true">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="Codig" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select d.*, b.* from venda_vendido d, banho b where codvenda=$P{Codig} and d.banho_cod=b.codigo]]>
+	</queryString>
+	<field name="CODIGO" class="java.lang.Integer"/>
+	<field name="CODVENDA" class="java.lang.Integer"/>
+	<field name="CODPROD" class="java.lang.Integer"/>
+	<field name="CODBARRA" class="java.lang.Integer"/>
+	<field name="DESCRICAO" class="java.lang.String"/>
+	<field name="QTDE" class="java.math.BigDecimal"/>
+	<field name="VL_PROD" class="java.math.BigDecimal"/>
+	<field name="VL_TOTAL" class="java.math.BigDecimal"/>
+	<field name="GRUPO" class="java.lang.String"/>
+	<field name="PEDRA" class="java.lang.String"/>
+	<field name="PEDRA_SIGLA" class="java.lang.String"/>
+	<field name="PEDRA_COD" class="java.lang.Integer"/>
+	<field name="COR" class="java.lang.String"/>
+	<field name="COR_SIGLA" class="java.lang.String"/>
+	<field name="COR_COD" class="java.lang.Integer"/>
+	<field name="BANHO" class="java.lang.String"/>
+	<field name="BANHO_SIGLA" class="java.lang.String"/>
+	<field name="BANHO_COD" class="java.lang.Integer"/>
+	<field name="TAMANHO" class="java.lang.String"/>
+	<field name="GRUPO_COD" class="java.lang.Integer"/>
+	<field name="DATAVENDA" class="java.sql.Date"/>
+	<field name="GRUPO_SIGLA" class="java.lang.String"/>
+	<field name="HORA" class="java.sql.Time"/>
+	<field name="LOJA" class="java.lang.Integer"/>
+	<field name="CODPRODUTO" class="java.lang.Integer"/>
+	<field name="SIGLA" class="java.lang.String"/>
+	<field name="GARANTIA" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<columnHeader>
+		<band height="21">
+			<staticText>
+				<reportElement x="0" y="1" width="58" height="20"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="false" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[COD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="58" y="1" width="170" height="20"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="false" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[DESCRIÇÃO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="255" y="0" width="44" height="20"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="false" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[PR]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="61" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="1" width="58" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODBARRA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="58" y="1" width="170" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{GRUPO}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="293" y="1" width="42" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{QTDE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="240" y="1" width="44" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_PROD}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="344" y="1" width="56" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_TOTAL}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="336" y="1" width="3" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[=]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="285" y="1" width="9" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[x]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="58" y="21" width="170" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{PEDRA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="240" y="21" width="160" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{BANHO}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="58" y="41" width="73" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[GARANTIA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="41" width="164" height="20" isPrintInFirstWholeBand="true"/>
+				<textElement>
+					<font fontName="Calibri" size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{GARANTIA}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="12">
+			<line>
+				<reportElement x="0" y="5" width="369" height="1" isPrintInFirstWholeBand="true"/>
+			</line>
+		</band>
+	</columnFooter>
+</jasperReport>

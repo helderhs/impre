@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>contaspagar</name>
+    <label>contaspagar</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.941-03:00</creationDate>
+    <updateDate>2012-08-14T09:57:07.161-03:00</updateDate>
+    <resource>ContasPagar</resource>
+    <resource>ContasPagarAtrasadas</resource>
+    <resource>ContasPagarFor</resource>
+    <resource>ContasPagarPag</resource>
+</folder>

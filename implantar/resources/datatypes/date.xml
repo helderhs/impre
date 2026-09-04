@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataType>
+    <folder>/datatypes</folder>
+    <name>date</name>
+    <version>0</version>
+    <label>date Label</label>
+    <description>date description</description>
+    <creationDate>2020-05-19T12:06:12.462-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.462-03:00</updateDate>
+    <type>3</type>
+    <strictMin>false</strictMin>
+    <strictMax>false</strictMax>
+</dataType>

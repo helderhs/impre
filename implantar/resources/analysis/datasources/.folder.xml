@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/analysis</parent>
+    <name>datasources</name>
+    <label>Analysis Data Sources</label>
+    <description>Data sources used by Analysis</description>
+    <creationDate>2020-05-19T12:06:11.617-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:43.258-02:00</updateDate>
+    <resource>FoodmartDataSource</resource>
+    <resource>FoodmartDataSourceJNDI</resource>
+    <resource>SugarCRMDataSource</resource>
+    <resource>SugarCRMDataSourceJNDI</resource>
+</folder>

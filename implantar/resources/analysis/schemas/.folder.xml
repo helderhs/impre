@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/analysis</parent>
+    <name>schemas</name>
+    <label>Analysis Schemas</label>
+    <description>Schemas used by Analysis</description>
+    <creationDate>2020-05-19T12:06:11.668-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:43.249-02:00</updateDate>
+    <resource>FoodmartSchema</resource>
+    <resource>FoodmartSchemaUpper</resource>
+    <resource>SugarCRMSchema</resource>
+    <resource>SugarCRMSchemaUpper</resource>
+</folder>

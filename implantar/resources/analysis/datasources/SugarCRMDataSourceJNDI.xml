@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jndiJdbcDataSource>
+    <folder>/analysis/datasources</folder>
+    <name>SugarCRMDataSourceJNDI</name>
+    <version>0</version>
+    <label>SugarCRM Data Source JNDI</label>
+    <description>SugarCRM Data Source JNDI</description>
+    <creationDate>2020-05-19T12:06:12.979-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.979-03:00</updateDate>
+    <jndiName>jdbc/sugarcrm</jndiName>
+</jndiJdbcDataSource>

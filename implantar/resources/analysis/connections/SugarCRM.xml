@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mondrianConnection>
+    <folder>/analysis/connections</folder>
+    <name>SugarCRM</name>
+    <version>0</version>
+    <label>SugarCRM</label>
+    <description>SugarCRM Mondrian Analysis Connection: only opportunities</description>
+    <creationDate>2020-05-19T12:06:12.992-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.992-03:00</updateDate>
+    <schema>
+        <uri>/analysis/schemas/SugarCRMSchema</uri>
+    </schema>
+    <dataSource>
+        <uri>/analysis/datasources/SugarCRMDataSourceJNDI</uri>
+    </dataSource>
+</mondrianConnection>

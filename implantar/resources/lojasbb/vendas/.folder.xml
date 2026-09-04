@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>vendas</name>
+    <label>vendas</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.110-03:00</creationDate>
+    <updateDate>2012-07-13T14:29:57.119-03:00</updateDate>
+    <resource>recibogar</resource>
+    <resource>Recibogar_subreport1</resource>
+    <resource>recibogar.pdf</resource>
+    <resource>recibovd</resource>
+    <resource>RelatorioVendas</resource>
+    <resource>resumovendas</resource>
+</folder>

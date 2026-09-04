@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/auditoria</folder>
+    <name>auditoriaVendasLj</name>
+    <version>0</version>
+    <label>auditoriaVendasLj</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:13.544-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.544-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="auditoriaVendasLj_.data" xsi:type="fileResource">
+            <folder>/lojasbb/auditoria/auditoriaVendasLj_files</folder>
+            <name>auditoriaVendasLj_</name>
+            <version>0</version>
+            <label>auditoriaVendasLj</label>
+            <creationDate>2020-05-19T12:06:13.544-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.544-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <uri>/Parametros/data1</uri>
+    </inputControl>
+    <inputControl>
+        <uri>/Parametros/data2</uri>
+    </inputControl>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/auditoria/auditoriaVendasLj_files</folder>
+            <name>loja</name>
+            <version>0</version>
+            <label>loja</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:13.544-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.544-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/auditoria/auditoriaVendasLj_files/loja_files</folder>
+                    <name>loja</name>
+                    <version>0</version>
+                    <label>loja</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:13.544-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:13.544-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

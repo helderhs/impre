@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>Parametros</name>
+    <label>Parametros</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.513-03:00</creationDate>
+    <updateDate>2013-01-23T11:37:51.126-02:00</updateDate>
+    <resource>codloja</resource>
+    <resource>data1</resource>
+    <resource>data2</resource>
+    <resource>nomeloja</resource>
+</folder>

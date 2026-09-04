@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/analysis</parent>
+    <name>connections</name>
+    <label>Analysis Connections</label>
+    <description>Connections used by Analysis</description>
+    <creationDate>2020-05-19T12:06:11.594-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:43.240-02:00</updateDate>
+    <resource>Foodmart</resource>
+    <resource>FoodmartXmlaConnection</resource>
+    <resource>SugarCRM</resource>
+    <resource>SugarCRMXmlaConnection</resource>
+</folder>

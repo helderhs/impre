@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>movimentacao</name>
+    <label>movimentacao</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.058-03:00</creationDate>
+    <updateDate>2013-05-24T10:00:19.652-03:00</updateDate>
+    <resource>mov_produtos</resource>
+    <resource>movimentacaobob</resource>
+</folder>

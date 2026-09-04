@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<olapUnit>
+    <folder>/analysis/views</folder>
+    <name>SugarCRM_sample</name>
+    <version>0</version>
+    <label>SugarCRM Sample Analysis View</label>
+    <description>Sample SugarCRM Analysis View: Sales Performance by Industry/Account</description>
+    <creationDate>2020-05-19T12:06:13.286-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.286-03:00</updateDate>
+    <olapClientConnection>
+        <uri>/analysis/connections/SugarCRM</uri>
+    </olapClientConnection>
+    <mdxQuery>select {[Measures].[Total Sale Amount], [Measures].[Number of Sales], [Measures].[Avg Sale Amount], [Measures].[Avg Time To Close (Days)], [Measures].[Avg Close Probability]} ON COLUMNS,  NON EMPTY {([Account Categorization].[All Accounts], [Close Period].[All Periods])} ON ROWS  from [SalesAnalysis]  where [Sale State].[All Types].[Closed Won]</mdxQuery>
+</olapUnit>

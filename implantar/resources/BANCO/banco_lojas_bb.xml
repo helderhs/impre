@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jdbcDataSource>
+    <folder>/BANCO</folder>
+    <name>banco_lojas_bb</name>
+    <version>0</version>
+    <label>banco lojas bb</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.254-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.254-03:00</updateDate>
+    <driver>org.firebirdsql.jdbc.FBDriver</driver>
+    <connectionUrl>jdbc:firebirdsql:localhost/3050:C://banco//BD.FDB?defaultResultSetHoldable=True</connectionUrl>
+    <connectionUser>sysdba</connectionUser>
+    <connectionPassword>masterkey</connectionPassword>
+    <timezone></timezone>
+</jdbcDataSource>

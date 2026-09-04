@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/estoque</folder>
+    <name>EstoqueMinimo</name>
+    <version>0</version>
+    <label>EstoqueMinimo</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:14.864-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:14.864-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="EstoqueMinimo_.data" xsi:type="fileResource">
+            <folder>/lojasbb/estoque/EstoqueMinimo_files</folder>
+            <name>EstoqueMinimo_</name>
+            <version>0</version>
+            <label>EstoqueMinimo</label>
+            <creationDate>2020-05-19T12:06:14.864-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.864-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_teste_tia_BDT</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/estoque/EstoqueMinimo_files</folder>
+            <name>cpg.qtde_l2</name>
+            <version>0</version>
+            <label>cpg.qtde_l2</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:14.864-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.864-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/estoque/EstoqueMinimo_files/cpg.qtde_l2_files</folder>
+                    <name>cpg.qtde_l2</name>
+                    <version>0</version>
+                    <label>cpg.qtde_l2</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:14.864-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:14.864-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/estoque/EstoqueMinimo_files</folder>
+            <name>loja</name>
+            <version>0</version>
+            <label>loja</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:14.864-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.864-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/estoque/EstoqueMinimo_files/loja_files</folder>
+                    <name>loja</name>
+                    <version>0</version>
+                    <label>loja</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:14.864-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:14.864-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <reportRenderingView></reportRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<olapUnit>
+    <folder>/analysis/views</folder>
+    <name>Foodmart_sample</name>
+    <version>0</version>
+    <label>Foodmart Sample Analysis View</label>
+    <description>Sample Analysis View: 2006 Q1 Foodmart Unit Sales</description>
+    <creationDate>2020-05-19T12:06:13.248-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.248-03:00</updateDate>
+    <olapClientConnection>
+        <uri>/analysis/connections/Foodmart</uri>
+    </olapClientConnection>
+    <mdxQuery>select {[Measures].[Unit Sales], [Measures].[Store Cost], [Measures].[Store Sales]} on columns, {([Promotion Media].[All Media], [Product].[All Products])} ON rows from Sales where ([Time].[2006].[Q4].[12])</mdxQuery>
+</olapUnit>

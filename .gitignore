@@ -1,0 +1,46 @@
+# ==========================================
+# Artefatos de Compilação e Deploy (Java/Tomcat)
+# ==========================================
+build/
+WebContent/WEB-INF/classes/
+*.class
+*.war
+Impre.war
+
+# ==========================================
+# Pastas de Versionamento Antigas (CVS / SVN)
+# ==========================================
+**/CVS/
+**/CVSold/
+**/.svn/
+CVS/
+CVSold/
+.svn/
+
+# ==========================================
+# Arquivos Temporários, Backups e Logs
+# ==========================================
+*.log
+*.tmp
+*.bak
+*.swp
+*.old
+*.jasperOLD
+*.OLDAPAGAR
+*.backup
+implantar/*.zip
+
+# ==========================================
+# Sistema Operacional (Windows / Mac)
+# ==========================================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ==========================================
+# Configurações de IDE e Caches
+# ==========================================
+.vscode/.history/
+.metadata/
+.recommenders/

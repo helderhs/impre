@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fileResource dataFile="overrides_ie7.css.data">
+    <folder>/themes/default</folder>
+    <name>overrides_ie7.css</name>
+    <version>0</version>
+    <label>overrides_ie7.css</label>
+    <creationDate>2020-05-19T11:59:58.874-03:00</creationDate>
+    <updateDate>2020-05-19T11:59:58.874-03:00</updateDate>
+    <fileType>css</fileType>
+</fileResource>

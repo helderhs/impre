@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>cliente</name>
+    <label>cliente</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.895-03:00</creationDate>
+    <updateDate>2013-09-25T11:50:34.661-03:00</updateDate>
+    <resource>historicoCli</resource>
+    <resource>historicoCliente</resource>
+</folder>

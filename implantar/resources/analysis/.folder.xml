@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>analysis</name>
+    <label>Analysis Components 23</label>
+    <description>Analysis Components 23</description>
+    <creationDate>2020-05-19T12:06:11.283-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:43.228-02:00</updateDate>
+    <folder>connections</folder>
+    <folder>datasources</folder>
+    <folder>reports</folder>
+    <folder>schemas</folder>
+    <folder>views</folder>
+    <folder>xmla</folder>
+</folder>

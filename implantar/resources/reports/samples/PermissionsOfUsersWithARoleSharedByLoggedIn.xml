@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/reports/samples</folder>
+    <name>PermissionsOfUsersWithARoleSharedByLoggedIn</name>
+    <version>0</version>
+    <label>Permissions Of Users with a role shared by LoggedIn</label>
+    <description>Input control controlled by user profile</description>
+    <creationDate>2020-05-19T12:06:15.919-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:15.919-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="PermissionsOfUsersWithARoleSharedByLoggedIn.data" xsi:type="fileResource">
+            <folder>/reports/samples/PermissionsOfUsersWithARoleSharedByLoggedIn_files</folder>
+            <name>PermissionsOfUsersWithARoleSharedByLoggedIn</name>
+            <version>0</version>
+            <label>Permissions Of Users with a role shared by LoggedIn</label>
+            <description>Input control controlled by user profile</description>
+            <creationDate>2020-05-19T12:06:15.919-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:15.919-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/datasources/repositoryDS</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/reports/samples/PermissionsOfUsersWithARoleSharedByLoggedIn_files</folder>
+            <name>RolesOfLoggedInUser</name>
+            <version>0</version>
+            <label>Roles of LoggedIn User</label>
+            <description>Roles of LoggedIn User</description>
+            <creationDate>2020-05-19T12:06:15.919-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:15.919-03:00</updateDate>
+            <type>7</type>
+            <mandatory>true</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <query>
+                <localResource xsi:type="query">
+                    <folder>/reports/samples/PermissionsOfUsersWithARoleSharedByLoggedIn_files/RolesOfLoggedInUser_files</folder>
+                    <name>RolesOfUserQuery</name>
+                    <version>0</version>
+                    <label>RolesOfUserQuery</label>
+                    <creationDate>2020-05-19T12:06:15.919-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:15.919-03:00</updateDate>
+                    <language>sql</language>
+                    <queryString>select rolename from JIRole where $X{IN, rolename, LoggedInUserRoles}</queryString>
+                    <dataSource>
+                        <uri>/datasources/repositoryDS</uri>
+                    </dataSource>
+                </localResource>
+            </query>
+            <queryVisibleColumn>rolename</queryVisibleColumn>
+            <queryValueColumn>rolename</queryValueColumn>
+        </localResource>
+    </inputControl>
+    <alwaysPromptControls>true</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

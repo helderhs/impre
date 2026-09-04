@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mondrianXmlaDefinition>
+    <folder>/analysis/xmla/definitions</folder>
+    <name>SugarCRMXmlaDefinition</name>
+    <version>0</version>
+    <label>SugarCRM Mondrian XMLA definition</label>
+    <description>SugarCRM Mondrian XMLA definition</description>
+    <creationDate>2020-05-19T12:06:16.456-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:16.456-03:00</updateDate>
+    <catalog>SugarCRM</catalog>
+    <mondrianConnection>
+        <uri>/analysis/connections/SugarCRM</uri>
+    </mondrianConnection>
+</mondrianXmlaDefinition>

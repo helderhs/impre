@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fileResource dataFile="FoodmartSchemaUpper.data">
+    <folder>/analysis/schemas</folder>
+    <name>FoodmartSchemaUpper</name>
+    <version>0</version>
+    <label>Foodmart Schema Uppercase</label>
+    <description>Foodmart Analysis Schema Uppercase</description>
+    <creationDate>2020-05-19T12:06:13.175-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.175-03:00</updateDate>
+    <fileType>olapMondrianSchema</fileType>
+</fileResource>

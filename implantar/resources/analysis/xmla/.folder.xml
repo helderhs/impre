@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/analysis</parent>
+    <name>xmla</name>
+    <label>xmla</label>
+    <description>xmla folder</description>
+    <creationDate>2020-05-19T12:06:11.718-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:45.090-02:00</updateDate>
+    <folder>definitions</folder>
+</folder>

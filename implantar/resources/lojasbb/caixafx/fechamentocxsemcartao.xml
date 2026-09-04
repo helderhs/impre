@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/caixafx</folder>
+    <name>fechamentocxsemcartao</name>
+    <version>0</version>
+    <label>fechamentocxsemcartao</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:13.831-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.831-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="fechamentocxsemcartao_.data" xsi:type="fileResource">
+            <folder>/lojasbb/caixafx/fechamentocxsemcartao_files</folder>
+            <name>fechamentocxsemcartao_</name>
+            <version>0</version>
+            <label>fechamentocxsemcartao</label>
+            <creationDate>2020-05-19T12:06:13.831-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.831-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/caixafx/fechamentocxsemcartao_files</folder>
+            <name>codig</name>
+            <version>0</version>
+            <label>codig</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:13.831-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.831-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/caixafx/fechamentocxsemcartao_files/codig_files</folder>
+                    <name>codig</name>
+                    <version>0</version>
+                    <label>codig</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:13.831-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:13.831-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <resource>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="fechamentocx_subreport1.jrxml.data" xsi:type="fileResource">
+            <folder>/lojasbb/caixafx/fechamentocxsemcartao_files</folder>
+            <name>fechamentocx_subreport1.jrxml</name>
+            <version>0</version>
+            <label>fechamentocx_subreport1.jrxml</label>
+            <description>fechamentocx_subreport1.jrxml</description>
+            <creationDate>2020-05-19T12:06:13.831-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.831-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </resource>
+    <resource>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="fechamentocx_subreport2.jrxml.data" xsi:type="fileResource">
+            <folder>/lojasbb/caixafx/fechamentocxsemcartao_files</folder>
+            <name>fechamentocx_subreport2.jrxml</name>
+            <version>0</version>
+            <label>fechamentocx_subreport2.jrxml</label>
+            <description>fechamentocx_subreport2.jrxml</description>
+            <creationDate>2020-05-19T12:06:13.831-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.831-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </resource>
+    <inputControlRenderingView></inputControlRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

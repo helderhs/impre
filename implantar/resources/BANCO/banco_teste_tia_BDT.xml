@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jdbcDataSource>
+    <folder>/BANCO</folder>
+    <name>banco_teste_tia_BDT</name>
+    <version>0</version>
+    <label>banco teste tia BDT</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.300-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.300-03:00</updateDate>
+    <driver>org.firebirdsql.jdbc.FBDriver</driver>
+    <connectionUrl>jdbc:firebirdsql:186.201.19.254/3050:C://banco//BDT.FDB?defaultResultSetHoldable=True</connectionUrl>
+    <connectionUser>sysdba</connectionUser>
+    <connectionPassword>masterkey</connectionPassword>
+    <timezone></timezone>
+</jdbcDataSource>

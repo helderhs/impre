@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>datasources</name>
+    <label>Data Sources</label>
+    <description>Data Sources used by reports</description>
+    <creationDate>2020-05-19T12:06:11.377-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:42.629-02:00</updateDate>
+    <resource>JServerJdbcDS</resource>
+    <resource>JServerJNDIDS</resource>
+    <resource>repositoryDS</resource>
+    <permission>
+        <permissionMask>32</permissionMask>
+        <recipient recipientType="role">ROLE_USER</recipient>
+    </permission>
+</folder>

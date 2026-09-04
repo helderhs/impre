@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/analysis/xmla</parent>
+    <name>definitions</name>
+    <label>definitions</label>
+    <description>definitions folder</description>
+    <creationDate>2020-05-19T12:06:12.192-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:45.184-02:00</updateDate>
+    <resource>FoodmartXmlaDefinition</resource>
+    <resource>SugarCRMXmlaDefinition</resource>
+</folder>

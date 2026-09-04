@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/cliente</folder>
+    <name>historicoCliente</name>
+    <version>0</version>
+    <label>historicoCliente</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:14.118-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:14.118-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="historicoCliente_.data" xsi:type="fileResource">
+            <folder>/lojasbb/cliente/historicoCliente_files</folder>
+            <name>historicoCliente_</name>
+            <version>0</version>
+            <label>historicoCliente</label>
+            <creationDate>2020-05-19T12:06:14.118-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.118-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/cliente/historicoCliente_files</folder>
+            <name>codcli</name>
+            <version>0</version>
+            <label>codcli</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:14.118-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.118-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/cliente/historicoCliente_files/codcli_files</folder>
+                    <name>codcli</name>
+                    <version>0</version>
+                    <label>codcli</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:14.118-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:14.118-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <reportRenderingView></reportRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

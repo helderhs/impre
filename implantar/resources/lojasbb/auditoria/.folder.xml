@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>auditoria</name>
+    <label>auditoria</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.814-03:00</creationDate>
+    <updateDate>2018-08-08T10:54:20.251-03:00</updateDate>
+    <resource>auditoriaContas</resource>
+    <resource>auditoriaContasLj</resource>
+    <resource>auditoriaVendas</resource>
+    <resource>auditoriaVendasAlt</resource>
+    <resource>auditoriaVendasLj</resource>
+    <resource>auditoriaVendasLjAlt</resource>
+</folder>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>themes</name>
+    <label>Themes</label>
+    <creationDate>2020-05-19T11:59:58.437-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:26.721-02:00</updateDate>
+    <folder>default</folder>
+    <folder>pods_summer</folder>
+    <permission>
+        <permissionMask>32</permissionMask>
+        <recipient recipientType="role">ROLE_USER</recipient>
+    </permission>
+</folder>

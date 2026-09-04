@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlaConnection>
+    <folder>/analysis/connections</folder>
+    <name>SugarCRMXmlaConnection</name>
+    <version>0</version>
+    <label>SugarCRM XML/A Connection</label>
+    <description>SugarCRM XML/A Connection</description>
+    <creationDate>2020-05-19T12:06:13.030-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.030-03:00</updateDate>
+    <connectionURL>http://localhost:8082/jasperserver/xmla</connectionURL>
+    <dataSource>Provider=Mondrian;DataSource=SugarCRM;</dataSource>
+    <catalog>SugarCRM</catalog>
+    <connectionUser>jasperadmin</connectionUser>
+    <connectionPassword>jasperadmin</connectionPassword>
+</xmlaConnection>

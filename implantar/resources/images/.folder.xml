@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>images</name>
+    <label>Images</label>
+    <description>Folder containing reusable images</description>
+    <creationDate>2020-05-19T12:06:11.453-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:42.716-02:00</updateDate>
+    <resource>JRLogo</resource>
+    <permission>
+        <permissionMask>32</permissionMask>
+        <recipient recipientType="role">ROLE_USER</recipient>
+    </permission>
+</folder>

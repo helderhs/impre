@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ContasPagar" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+	<property name="ireport.zoom" value="1.5"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="data1" class="java.util.Date">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="data2" class="java.util.Date">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="codloja" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="nomeloja" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select cp.* , esp.cartao from contasreceber cp  , especie esp
+where    cp.codespecie=esp.codigo
+and cp.deletada != 1
+and
+cp.dt_recebimento between  $P{data1} and $P{data2}
+and cp.loja=$P{codloja} and esp.cartao = 0
+order by cp.dt_vencimento]]>
+	</queryString>
+	<field name="CODIGO" class="java.lang.Integer"/>
+	<field name="CODOP" class="java.lang.Integer"/>
+	<field name="CODCLIENTE" class="java.lang.Integer"/>
+	<field name="NOMECLIENTE" class="java.lang.String"/>
+	<field name="CODCC" class="java.lang.Integer"/>
+	<field name="NOMECC" class="java.lang.String"/>
+	<field name="CODPC" class="java.lang.Integer"/>
+	<field name="NOMEPC" class="java.lang.String"/>
+	<field name="DOCUMENTO" class="java.lang.String"/>
+	<field name="DT_EMISSAO" class="java.sql.Date"/>
+	<field name="DT_VENCIMENTO" class="java.sql.Date"/>
+	<field name="VL_TOTAL" class="java.math.BigDecimal"/>
+	<field name="VL_LIQUIDO" class="java.math.BigDecimal"/>
+	<field name="VL_BRUTO" class="java.math.BigDecimal"/>
+	<field name="PARCELA" class="java.lang.Integer"/>
+	<field name="PARCELAMAX" class="java.lang.Integer"/>
+	<field name="PARCELAMXF" class="java.lang.String"/>
+	<field name="REGISTRO" class="java.lang.Integer"/>
+	<field name="MULTA" class="java.math.BigDecimal"/>
+	<field name="JUROS" class="java.math.BigDecimal"/>
+	<field name="DESCONTO" class="java.math.BigDecimal"/>
+	<field name="DT_RECEBIMENTO" class="java.sql.Date"/>
+	<field name="VL_RECEBIDO" class="java.math.BigDecimal"/>
+	<field name="CODCAIXA" class="java.lang.Integer"/>
+	<field name="CAIXA" class="java.lang.String"/>
+	<field name="CODESPECIE" class="java.lang.Integer"/>
+	<field name="ESPECIE" class="java.lang.String"/>
+	<field name="OBS" class="java.lang.String"/>
+	<field name="DESCONTOOLD" class="java.math.BigDecimal"/>
+	<field name="LOJA" class="java.lang.Integer"/>
+	<field name="USUARIO" class="java.lang.Integer"/>
+	<field name="USUARIONOME" class="java.lang.String"/>
+	<field name="REGCHEQUE_GERAL" class="java.lang.Integer"/>
+	<field name="FCAIXA" class="java.lang.Integer"/>
+	<field name="CODMOV" class="java.lang.Integer"/>
+	<field name="DELETADA" class="java.lang.Integer"/>
+	<field name="CARTAO" class="java.lang.Integer"/>
+	<variable name="VL_BRUTO_1" class="java.math.BigDecimal" resetType="Column" calculation="Sum">
+		<variableExpression><![CDATA[$F{VL_BRUTO}]]></variableExpression>
+	</variable>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="46" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="555" height="26"/>
+				<textElement textAlignment="Center">
+					<font size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CONTAS RECEBIDAS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="268" y="26" width="50" height="20"/>
+				<textElement textAlignment="Right">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LOJA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="318" y="26" width="236" height="20"/>
+				<textElement>
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$P{nomeloja}]]></textFieldExpression>
+			</textField>
+			<textField pattern="MM/dd/yyyy">
+				<reportElement x="0" y="26" width="103" height="20"/>
+				<textElement textAlignment="Right">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.util.Date"><![CDATA[$P{data1}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="145" y="26" width="123" height="20"/>
+				<textElement>
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.util.Date"><![CDATA[$P{data2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="103" y="26" width="42" height="20"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[A]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="39" height="20"/>
+				<textElement>
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[COD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="147" y="0" width="153" height="20"/>
+				<textElement>
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[COD/NOME FORNECEDOR]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="300" y="0" width="77" height="20"/>
+				<textElement>
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DOCUMENTO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="377" y="0" width="60" height="20"/>
+				<textElement>
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[VENC]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="437" y="0" width="56" height="20"/>
+				<textElement>
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[VALOR]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="87" y="0" width="58" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[EMISSÃO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="493" y="0" width="62" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[PAGO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="0" width="48" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[CODOP]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="39" height="20"/>
+				<textElement>
+					<font size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODIGO}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="300" y="0" width="77" height="20"/>
+				<textElement>
+					<font size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{DOCUMENTO}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="377" y="0" width="60" height="20"/>
+				<textElement>
+					<font size="10"/>
+				</textElement>
+				<textFieldExpression class="java.util.Date"><![CDATA[$F{DT_VENCIMENTO}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="437" y="0" width="56" height="20"/>
+				<textElement>
+					<font size="10"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_LIQUIDO}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="87" y="0" width="58" height="20"/>
+				<textElement/>
+				<textFieldExpression class="java.util.Date"><![CDATA[$F{DT_EMISSAO}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="39" y="0" width="48" height="20"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODOP}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="147" y="0" width="37" height="20"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODCLIENTE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="184" y="0" width="116" height="20"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{NOMECLIENTE}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="493" y="0" width="61" height="20"/>
+				<textElement/>
+				<textFieldExpression class="java.util.Date"><![CDATA[$F{DT_RECEBIMENTO}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="22" splitType="Stretch">
+			<textField pattern="#,##0.00">
+				<reportElement x="353" y="0" width="100" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$V{VL_BRUTO_1}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnFooter>
+</jasperReport>

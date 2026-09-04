@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlaConnection>
+    <folder>/analysis/connections</folder>
+    <name>FoodmartXmlaConnection</name>
+    <version>0</version>
+    <label>Foodmart XML/A Connection</label>
+    <description>Foodmart XML/A Connection</description>
+    <creationDate>2020-05-19T12:06:12.892-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.892-03:00</updateDate>
+    <connectionURL>http://localhost:8082/jasperserver/xmla</connectionURL>
+    <dataSource>Provider=Mondrian;DataSource=Foodmart;</dataSource>
+    <catalog>Foodmart</catalog>
+    <connectionUser>jasperadmin</connectionUser>
+    <connectionPassword>jasperadmin</connectionPassword>
+</xmlaConnection>

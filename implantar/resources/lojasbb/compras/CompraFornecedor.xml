@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/compras</folder>
+    <name>CompraFornecedor</name>
+    <version>0</version>
+    <label>CompraFornecedor</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:14.170-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:14.170-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="CompraFornecedor_.data" xsi:type="fileResource">
+            <folder>/lojasbb/compras/CompraFornecedor_files</folder>
+            <name>CompraFornecedor_</name>
+            <version>0</version>
+            <label>CompraFornecedor</label>
+            <creationDate>2020-05-19T12:06:14.170-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.170-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_lojas_bb</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/compras/CompraFornecedor_files</folder>
+            <name>codig</name>
+            <version>0</version>
+            <label>codig</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:14.170-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:14.170-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/compras/CompraFornecedor_files/codig_files</folder>
+                    <name>codig</name>
+                    <version>0</version>
+                    <label>codig</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:14.170-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:14.170-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <inputControlRenderingView></inputControlRenderingView>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

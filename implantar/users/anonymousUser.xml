@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<user>
+    <username>anonymousUser</username>
+    <fullName>anonymousUser</fullName>
+    <password></password>
+    <externallyDefined>false</externallyDefined>
+    <enabled>true</enabled>
+    <role>ROLE_ANONYMOUS</role>
+    <previousPasswordChangeTime>2011-11-28T21:25:26.575-02:00</previousPasswordChangeTime>
+</user>

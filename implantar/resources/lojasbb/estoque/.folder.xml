@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>estoque</name>
+    <label>estoque</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.013-03:00</creationDate>
+    <updateDate>2012-07-24T15:31:28.394-03:00</updateDate>
+    <resource>EstoqueMinimo</resource>
+    <resource>historicoprodgeral</resource>
+    <resource>naoVendidos</resource>
+    <resource>naoVendidosTodasLojas</resource>
+</folder>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>cheque</name>
+    <label>cheque</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.871-03:00</creationDate>
+    <updateDate>2013-07-12T12:27:59.520-03:00</updateDate>
+    <resource>cheque_cred</resource>
+    <resource>cheque_deb</resource>
+</folder>

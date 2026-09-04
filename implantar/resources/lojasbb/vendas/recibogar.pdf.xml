@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<contentResource dataFile="recibogar.pdf">
+    <folder>/lojasbb/vendas</folder>
+    <name>recibogar.pdf</name>
+    <version>0</version>
+    <label>recibogar.pdf</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:15.317-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:15.317-03:00</updateDate>
+    <fileType>pdf</fileType>
+</contentResource>

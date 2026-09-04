@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fileResource dataFile="overrides_custom.css.data">
+    <folder>/themes/pods_summer</folder>
+    <name>overrides_custom.css</name>
+    <version>0</version>
+    <label>overrides_custom.css</label>
+    <creationDate>2020-05-19T11:59:59.077-03:00</creationDate>
+    <updateDate>2020-05-19T11:59:59.077-03:00</updateDate>
+    <fileType>css</fileType>
+</fileResource>

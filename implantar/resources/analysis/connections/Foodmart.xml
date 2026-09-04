@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mondrianConnection>
+    <folder>/analysis/connections</folder>
+    <name>Foodmart</name>
+    <version>0</version>
+    <label>Foodmart</label>
+    <description>Foodmart Mondrian Analysis Connection</description>
+    <creationDate>2020-05-19T12:06:12.839-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.839-03:00</updateDate>
+    <schema>
+        <uri>/analysis/schemas/FoodmartSchema</uri>
+    </schema>
+    <dataSource>
+        <uri>/analysis/datasources/FoodmartDataSourceJNDI</uri>
+    </dataSource>
+</mondrianConnection>

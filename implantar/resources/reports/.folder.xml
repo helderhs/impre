@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>reports</name>
+    <label>Reports</label>
+    <description>Reports</description>
+    <creationDate>2020-05-19T12:06:11.535-03:00</creationDate>
+    <updateDate>2011-11-28T21:25:42.669-02:00</updateDate>
+    <folder>samples</folder>
+    <permission>
+        <permissionMask>30</permissionMask>
+        <recipient recipientType="role">ROLE_USER</recipient>
+    </permission>
+</folder>

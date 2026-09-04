@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/vendas</folder>
+    <name>recibovd</name>
+    <version>0</version>
+    <label>recibovd</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:15.353-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:15.353-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="recibovd_.data" xsi:type="fileResource">
+            <folder>/lojasbb/vendas/recibovd_files</folder>
+            <name>recibovd_</name>
+            <version>0</version>
+            <label>recibovd</label>
+            <creationDate>2020-05-19T12:06:15.353-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:15.353-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_teste_tia_BDT</uri>
+    </dataSource>
+    <alwaysPromptControls>false</alwaysPromptControls>
+    <controlsLayout>1</controlsLayout>
+</reportUnit>

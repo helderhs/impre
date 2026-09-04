@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="devolucaobob" language="groovy" pageWidth="200" pageHeight="850" columnWidth="196" leftMargin="2" rightMargin="2" topMargin="2" bottomMargin="2" isIgnorePagination="true">
+	<property name="ireport.zoom" value="3.0000000000000013"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="codigo" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select mc.codigo,mc.codloja,mc.nomeloja,mc.qtdeprodutos,mc.vl_produtos,mc.vendedorcod,mc.vendedornome,
+mc.dt_mov,mc.hora,mc.nomefornecedordest,mc.codfornecedordest,mc.liberada, mp.codprod,mp.codbarra,mp.cor,mp.grupo,mp.pedra,mp.MOTIVO_OBS,
+mp.banho,mp.tamanho,mp.qtde,mp.vl_prod,mp.vl_total, mp.codfab,mp.banho_sigla,mp.motivo
+
+ from dev_cab mc, dev_produtos mp
+where
+mc.codigo=mp.codmov and
+mc.codigo= $P{codigo}
+
+order by mp.codbarra]]>
+	</queryString>
+	<field name="CODIGO" class="java.lang.Integer"/>
+	<field name="CODLOJA" class="java.lang.Integer"/>
+	<field name="NOMELOJA" class="java.lang.String"/>
+	<field name="QTDEPRODUTOS" class="java.math.BigDecimal"/>
+	<field name="VL_PRODUTOS" class="java.math.BigDecimal"/>
+	<field name="VENDEDORCOD" class="java.lang.Integer"/>
+	<field name="VENDEDORNOME" class="java.lang.String"/>
+	<field name="DT_MOV" class="java.sql.Date"/>
+	<field name="HORA" class="java.sql.Time"/>
+	<field name="NOMEFORNECEDORDEST" class="java.lang.String"/>
+	<field name="CODFORNECEDORDEST" class="java.lang.Integer"/>
+	<field name="LIBERADA" class="java.lang.String"/>
+	<field name="CODPROD" class="java.lang.Integer"/>
+	<field name="CODBARRA" class="java.lang.Integer"/>
+	<field name="COR" class="java.lang.String"/>
+	<field name="GRUPO" class="java.lang.String"/>
+	<field name="PEDRA" class="java.lang.String"/>
+	<field name="MOTIVO_OBS" class="java.lang.String"/>
+	<field name="BANHO" class="java.lang.String"/>
+	<field name="TAMANHO" class="java.lang.String"/>
+	<field name="QTDE" class="java.math.BigDecimal"/>
+	<field name="VL_PROD" class="java.math.BigDecimal"/>
+	<field name="VL_TOTAL" class="java.math.BigDecimal"/>
+	<field name="CODFAB" class="java.lang.String"/>
+	<field name="BANHO_SIGLA" class="java.lang.String"/>
+	<field name="MOTIVO" class="java.lang.String"/>
+	<variable name="QTDE_1" class="java.math.BigDecimal" resetType="Column" calculation="Sum">
+		<variableExpression><![CDATA[$F{QTDE}]]></variableExpression>
+	</variable>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="126" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="196" height="20"/>
+				<textElement textAlignment="Center">
+					<font fontName="Calibri" size="15" isBold="true" isItalic="false" isUnderline="true"/>
+				</textElement>
+				<text><![CDATA[DEVOLUÇÃO DE PRODUTOS]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="44" y="63" width="152" height="15"/>
+				<textElement>
+					<font size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{VENDEDORNOME}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="48" y="33" width="100" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODIGO}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="28" y="48" width="168" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{NOMELOJA}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="33" width="48" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Devolução:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="63" width="44" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Operador:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="48" width="28" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Loja:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="80" y="93" width="116" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{NOMEFORNECEDORDEST}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="78" width="28" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DATA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="52" y="93" width="28" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODFORNECEDORDEST}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="93" width="52" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Fornecedor:]]></text>
+			</staticText>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="28" y="78" width="101" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.util.Date"><![CDATA[$F{DT_MOV}]]></textFieldExpression>
+			</textField>
+			<textField pattern="h.mm a">
+				<reportElement x="129" y="78" width="67" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.sql.Time"><![CDATA[$F{HORA}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="125" width="196" height="1"/>
+			</line>
+			<textField pattern="#,##0.00">
+				<reportElement x="24" y="108" width="28" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{QTDEPRODUTOS}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="108" width="44" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Total(R$):]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="108" width="24" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Itens:]]></text>
+			</staticText>
+			<textField pattern="#,##0.00">
+				<reportElement x="119" y="108" width="77" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_PRODUTOS}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="14" width="196" height="20"/>
+				<textElement textAlignment="Center">
+					<font fontName="Calibri" size="15" isBold="true" isItalic="false" isUnderline="true"/>
+				</textElement>
+				<text><![CDATA[BRILHO BRASIL]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="15" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="45" height="15"/>
+				<textElement>
+					<font fontName="Calibri" isBold="true"/>
+				</textElement>
+				<text><![CDATA[BARRA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="44" y="0" width="60" height="15"/>
+				<textElement>
+					<font fontName="Calibri" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FAB]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="124" y="0" width="72" height="15"/>
+				<textElement>
+					<font fontName="Calibri" isBold="true"/>
+				</textElement>
+				<text><![CDATA[QTDE/VALOR]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="104" y="0" width="20" height="15"/>
+				<textElement>
+					<font fontName="Calibri" isBold="true"/>
+				</textElement>
+				<text><![CDATA[BANHO]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="19" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="45" height="15"/>
+				<textElement>
+					<font fontName="Calibri"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODBARRA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="44" y="0" width="60" height="15"/>
+				<textElement>
+					<font fontName="Calibri"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{CODFAB}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="166" y="0" width="30" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_TOTAL}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0">
+				<reportElement x="124" y="0" width="12" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{QTDE}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="136" y="0" width="30" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="10"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_PROD}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="104" y="0" width="20" height="15"/>
+				<textElement>
+					<font fontName="Calibri"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{BANHO_SIGLA}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+				<reportElement x="0" y="15" width="196" height="2"/>
+				<textElement>
+					<font size="9" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{MOTIVO}.toString()
++"\n"+
+$F{MOTIVO_OBS}.toString()]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

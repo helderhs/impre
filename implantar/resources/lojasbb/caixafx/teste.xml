@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reportUnit>
+    <folder>/lojasbb/caixafx</folder>
+    <name>teste</name>
+    <version>0</version>
+    <label>teste</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:13.885-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:13.885-03:00</updateDate>
+    <mainReport>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="teste_.data" xsi:type="fileResource">
+            <folder>/lojasbb/caixafx/teste_files</folder>
+            <name>teste_</name>
+            <version>0</version>
+            <label>teste</label>
+            <creationDate>2020-05-19T12:06:13.885-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.885-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </mainReport>
+    <dataSource>
+        <uri>/BANCO/banco_teste_tia_BDT</uri>
+    </dataSource>
+    <inputControl>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="inputControl">
+            <folder>/lojasbb/caixafx/teste_files</folder>
+            <name>param</name>
+            <version>0</version>
+            <label>param</label>
+            <description></description>
+            <creationDate>2020-05-19T12:06:13.885-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.885-03:00</updateDate>
+            <type>2</type>
+            <mandatory>false</mandatory>
+            <readOnly>false</readOnly>
+            <visible>true</visible>
+            <dataType>
+                <localResource xsi:type="dataType">
+                    <folder>/lojasbb/caixafx/teste_files/param_files</folder>
+                    <name>param</name>
+                    <version>0</version>
+                    <label>param</label>
+                    <description></description>
+                    <creationDate>2020-05-19T12:06:13.885-03:00</creationDate>
+                    <updateDate>2020-05-19T12:06:13.885-03:00</updateDate>
+                    <type>1</type>
+                    <regularExpr></regularExpr>
+                    <strictMin>false</strictMin>
+                    <strictMax>false</strictMax>
+                </localResource>
+            </dataType>
+        </localResource>
+    </inputControl>
+    <resource>
+        <localResource
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            dataFile="teste_subreport1.jrxml.data" xsi:type="fileResource">
+            <folder>/lojasbb/caixafx/teste_files</folder>
+            <name>teste_subreport1.jrxml</name>
+            <version>0</version>
+            <label>teste_subreport1.jrxml</label>
+            <description>teste_subreport1.jrxml</description>
+            <creationDate>2020-05-19T12:06:13.885-03:00</creationDate>
+            <updateDate>2020-05-19T12:06:13.885-03:00</updateDate>
+            <fileType>jrxml</fileType>
+        </localResource>
+    </resource>
+    <inputControlRenderingView></inputControlRenderingView>
+    <reportRenderingView></reportRenderingView>
+    <alwaysPromptControls>true</alwaysPromptControls>
+    <controlsLayout>2</controlsLayout>
+</reportUnit>

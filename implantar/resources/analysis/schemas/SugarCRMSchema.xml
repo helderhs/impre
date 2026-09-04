@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fileResource dataFile="SugarCRMSchema.data">
+    <folder>/analysis/schemas</folder>
+    <name>SugarCRMSchema</name>
+    <version>0</version>
+    <label>SugarCRM Schema</label>
+    <description>SugarCRM Analysis Schema</description>
+    <creationDate>2020-05-19T12:06:12.947-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.947-03:00</updateDate>
+    <fileType>olapMondrianSchema</fileType>
+</fileResource>

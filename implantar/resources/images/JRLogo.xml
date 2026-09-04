@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fileResource dataFile="JRLogo.data">
+    <folder>/images</folder>
+    <name>JRLogo</name>
+    <version>0</version>
+    <label>JR logo</label>
+    <description>JR logo</description>
+    <creationDate>2020-05-19T12:06:12.510-03:00</creationDate>
+    <updateDate>2020-05-19T12:06:12.510-03:00</updateDate>
+    <fileType>img</fileType>
+</fileResource>

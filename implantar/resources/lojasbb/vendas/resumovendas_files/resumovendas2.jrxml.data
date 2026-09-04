@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="resumgeral_subreport2" language="groovy" pageWidth="565" pageHeight="900" columnWidth="565" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" isIgnorePagination="true">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="data1" class="java.util.Date">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="data2" class="java.util.Date">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="k" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<parameter name="SUBREPORT_DIR" class="java.lang.String" isForPrompting="false">
+		<defaultValueExpression><![CDATA["D:\\Dropbox\\relatorios\\novoresumovendas\\"]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select
+vdd.vendedorcod,vdd.vendedornome,
+--EMBALAGENS QTDE
+(
+select coalesce (sum(vv.qtde),0) from venda_vendido vv, venda vd
+ where vv.datavenda  between  $P{data1} and $P{data2}
+and vv.codvenda=vd.codigo and vd.vendedorcod=vdd.vendedorcod and vv.grupo_cod=17
+) as EmbalagensQtde ,
+--EMBALAGENS
+(
+select coalesce (sum(vv.vl_total),0) from venda_vendido vv, venda vd
+ where vv.datavenda  between  $P{data1} and $P{data2}
+and vv.codvenda=vd.codigo and vd.vendedorcod=vdd.vendedorcod and vv.grupo_cod=17
+) as Embalagens ,
+-- TOTAL
+(
+select sum(vd.vl_totalvendtroc-
+(case when vd.desconto > 0 then vd.desconto else 0 end))
+from venda  vd where vd.dt_venda  between  $P{data1} and $P{data2}
+and vd.vendedorcod=vdd.vendedorcod and vd.loja = $P{k}
+) as total ,
+
+-- ITENS VENDIDOS
+(select sum(vv.qtde) from venda_vendido vv, venda vd where vv.codvenda=vd.codigo  and vd.vendedorcod=vdd.vendedorcod
+and datavenda between  $P{data1} and $P{data2}   and vd.loja = $P{k})  as itemvend  ,
+-- VENDAS = CLIENTES ATENDIDOS
+(select count(codigo) from venda vd where vd.vendedorcod=VDD.vendedorcod
+and vd.dt_venda between  $P{data1} and $P{data2} and vd.loja = $P{k})  as vendas
+--AMARRAÇÃO
+from venda vdd
+where vdd.dt_venda between  $P{data1} and $P{data2}
+and vdd.loja=$P{k}
+group by vdd.vendedorcod,vdd.vendedornome]]>
+	</queryString>
+	<field name="VENDEDORCOD" class="java.lang.Integer"/>
+	<field name="VENDEDORNOME" class="java.lang.String"/>
+	<field name="EMBALAGENSQTDE" class="java.math.BigDecimal"/>
+	<field name="EMBALAGENS" class="java.math.BigDecimal"/>
+	<field name="TOTAL" class="java.math.BigDecimal"/>
+	<field name="ITEMVEND" class="java.math.BigDecimal"/>
+	<field name="VENDAS" class="java.lang.Integer"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<columnHeader>
+		<band height="35">
+			<staticText>
+				<reportElement x="2" y="19" width="56" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CÓDIGO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="59" y="19" width="156" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NOME]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="215" y="18" width="55" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[VALOR]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="270" y="19" width="27" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[COM]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="2" y="0" width="145" height="24"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[*****************]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="17" width="565" height="2"/>
+			</line>
+			<line>
+				<reportElement x="0" y="34" width="565" height="1"/>
+			</line>
+			<staticText>
+				<reportElement x="297" y="19" width="48" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ITENS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="345" y="18" width="45" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[VENDAS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="390" y="18" width="63" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[EM QT / VL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="504" y="19" width="61" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TOTAL-EMB]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="453" y="18" width="61" height="15"/>
+				<textElement>
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[T-MEDIO]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="18" splitType="Stretch">
+			<textField>
+				<reportElement x="2" y="0" width="56" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{VENDEDORCOD}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="215" y="-1" width="55" height="17"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{TOTAL}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="59" y="0" width="156" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{VENDEDORNOME}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="297" y="0" width="48" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{ITEMVEND}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="345" y="0" width="45" height="16"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{VENDAS}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="390" y="0" width="25" height="16"/>
+				<textElement>
+					<font fontName="Calibri"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{EMBALAGENSQTDE}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00" isBlankWhenNull="true">
+				<reportElement x="415" y="0" width="38" height="16"/>
+				<textElement>
+					<font fontName="Calibri" isBold="false"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{EMBALAGENS}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="270" y="0" width="27" height="17"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[0,00]]></text>
+			</staticText>
+			<textField pattern="#,##0.00">
+				<reportElement x="504" y="1" width="61" height="17"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{TOTAL}-$F{EMBALAGENS}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="453" y="1" width="51" height="17"/>
+				<textElement>
+					<font fontName="Calibri" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[($F{TOTAL}.floatValue() - $F{EMBALAGENS}.floatValue() ) / (
+$F{ITEMVEND}.floatValue() - $F{EMBALAGENSQTDE}.floatValue()
+)]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<summary>
+		<band height="19">
+			<subreport>
+				<reportElement x="2" y="0" width="563" height="19"/>
+				<subreportParameter name="data1">
+					<subreportParameterExpression><![CDATA[$P{data1}]]></subreportParameterExpression>
+				</subreportParameter>
+				<subreportParameter name="data2">
+					<subreportParameterExpression><![CDATA[$P{data2}]]></subreportParameterExpression>
+				</subreportParameter>
+				<subreportParameter name="k">
+					<subreportParameterExpression><![CDATA[$P{k}]]></subreportParameterExpression>
+				</subreportParameter>
+				<connectionExpression><![CDATA[$P{REPORT_CONNECTION}]]></connectionExpression>
+				<subreportExpression class="java.lang.String"><![CDATA["repo:resumovendas2_subreport1.jrxml"]]></subreportExpression>
+			</subreport>
+		</band>
+	</summary>
+</jasperReport>

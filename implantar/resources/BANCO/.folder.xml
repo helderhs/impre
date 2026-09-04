@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/</parent>
+    <name>BANCO</name>
+    <label>BANCO</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:11.324-03:00</creationDate>
+    <updateDate>2012-07-11T16:16:07.989-03:00</updateDate>
+    <resource>banco_lojas_bb</resource>
+    <resource>banco_teste_tia_BDT</resource>
+</folder>

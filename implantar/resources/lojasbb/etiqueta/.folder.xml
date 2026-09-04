@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<folder>
+    <parent>/lojasbb</parent>
+    <name>etiqueta</name>
+    <label>etiqueta</label>
+    <description></description>
+    <creationDate>2020-05-19T12:06:12.036-03:00</creationDate>
+    <updateDate>2019-09-11T09:28:47.255-03:00</updateDate>
+    <resource>etiquetaMod2</resource>
+</folder>
