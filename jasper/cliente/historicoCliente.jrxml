@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="historicoCliente" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="codcli" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[select vv.codvenda,vv.datavenda,vv.codbarra, vv.qtde, vv.descricao,vv.pedra,vv.banho, vd.codcli, vd.nomecli
+,vv.loja ,vd.nomecli,vv.vl_prod
+from venda_vendido vv, venda vd
+where vv.codvenda=vd.codigo
+and vd.codcli=$P{codcli}
+order by vv.datavenda]]>
+	</queryString>
+	<field name="CODVENDA" class="java.lang.Integer"/>
+	<field name="DATAVENDA" class="java.sql.Date"/>
+	<field name="CODBARRA" class="java.lang.Integer"/>
+	<field name="QTDE" class="java.math.BigDecimal"/>
+	<field name="DESCRICAO" class="java.lang.String"/>
+	<field name="PEDRA" class="java.lang.String"/>
+	<field name="BANHO" class="java.lang.String"/>
+	<field name="CODCLI" class="java.lang.Integer"/>
+	<field name="NOMECLI" class="java.lang.String"/>
+	<field name="LOJA" class="java.lang.Integer"/>
+	<field name="VL_PROD" class="java.math.BigDecimal"/>
+	<variable name="VL_PROD_1" class="java.math.BigDecimal" calculation="Sum">
+		<variableExpression><![CDATA[$F{VL_PROD}]]></variableExpression>
+	</variable>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="30" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="168" height="28"/>
+				<textElement>
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Histórico Cliente:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="168" y="0" width="387" height="28"/>
+				<textElement>
+					<font size="18" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{NOMECLI}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="20">
+			<staticText>
+				<reportElement x="0" y="0" width="41" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[COD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="41" y="0" width="61" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DATA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="102" y="0" width="52" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CODB]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="309" y="0" width="85" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[PEDRA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="394" y="0" width="85" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[BANHO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="154" y="0" width="34" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[QTDE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="188" y="0" width="121" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DESCRICAO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="479" y="0" width="47" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[VALOR]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="526" y="0" width="29" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LOJA]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="16" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="41" height="16"/>
+				<textElement>
+					<font size="10"/>
+				</textElement>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODVENDA}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="41" y="0" width="61" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.util.Date"><![CDATA[$F{DATAVENDA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="102" y="0" width="52" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{CODBARRA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="309" y="0" width="85" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{PEDRA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="394" y="0" width="85" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{BANHO}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="154" y="0" width="34" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{QTDE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="188" y="0" width="121" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{DESCRICAO}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="479" y="0" width="47" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$F{VL_PROD}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="526" y="0" width="29" height="16"/>
+				<textElement/>
+				<textFieldExpression class="java.lang.Integer"><![CDATA[$F{LOJA}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<summary>
+		<band height="20" splitType="Stretch">
+			<textField pattern="#,##0.00">
+				<reportElement x="479" y="0" width="76" height="20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.math.BigDecimal"><![CDATA[$V{VL_PROD_1}]]></textFieldExpression>
+			</textField>
+		</band>
+	</summary>
+</jasperReport>

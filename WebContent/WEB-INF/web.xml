@@ -199,4 +199,27 @@
     <servlet-name>GeraEtiquetaMod2</servlet-name>
     <url-pattern>/GeraEtiquetaMod2</url-pattern>
   </servlet-mapping>
+  <servlet>
+    <description>Servlet Dinâmico de Relatórios Jasper</description>
+    <display-name>JasperServlet</display-name>
+    <servlet-name>JasperServlet</servlet-name>
+    <servlet-class>util.JasperServlet</servlet-class>
+    <init-param>
+      <description>Host do Firebird usado pelos relatórios (padrão: localhost)</description>
+      <param-name>dbHost</param-name>
+      <param-value>217.217.85.86</param-value>
+    </init-param>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>JasperServlet</servlet-name>
+    <url-pattern>/jasper/*</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>JasperServlet</servlet-name>
+    <url-pattern>/jasper</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>JasperServlet</servlet-name>
+    <url-pattern>/flow.html</url-pattern>
+  </servlet-mapping>
 </web-app>

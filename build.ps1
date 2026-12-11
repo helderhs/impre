@@ -89,11 +89,20 @@ if (-not $NoDeploy) {
         Copy-Item -Path "$warFile" -Destination "$destWar" -Force
         Write-Host "   Copiado com sucesso para: $destWar" -ForegroundColor Green
         
-        # Se ja existir pasta descompactada no Tomcat, atualiza as classes direto para hot-reload
+        # Se ja existir pasta descompactada no Tomcat, atualiza as classes e relatorios direto para hot-reload
         $tomcatExplodedClasses = Join-Path $webappsDir "Impre\WEB-INF\classes"
         if (Test-Path $tomcatExplodedClasses) {
             Copy-Item -Path "$classesDir\*" -Destination "$tomcatExplodedClasses" -Recurse -Force
-            Write-Host "   Classes sincronizadas na pasta descompactada do Tomcat!" -ForegroundColor Green
+            Copy-Item -Path (Join-Path $webContentDir "WEB-INF\web.xml") -Destination (Join-Path $webappsDir "Impre\WEB-INF\web.xml") -Force
+            Write-Host "   Classes e web.xml sincronizados na pasta descompactada do Tomcat!" -ForegroundColor Green
+        }
+        
+        $localJasper = Join-Path $webContentDir "jasper"
+        $tomcatExplodedJasper = Join-Path $webappsDir "Impre\jasper"
+        if (Test-Path $localJasper) {
+            if (-not (Test-Path $tomcatExplodedJasper)) { New-Item -ItemType Directory -Path $tomcatExplodedJasper -Force | Out-Null }
+            Copy-Item -Path "$localJasper\*" -Destination "$tomcatExplodedJasper" -Recurse -Force
+            Write-Host "   Relatorios /jasper sincronizados no Tomcat!" -ForegroundColor Green
         }
         
         Write-Host ""

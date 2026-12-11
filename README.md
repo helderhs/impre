@@ -46,6 +46,24 @@ d:\lojasbb\Impre/
 │   └── tasks.json             # Tarefa de build no editor (Ctrl+Shift+B)
 ├── build.bat                  # Atalho em lote para executar build.ps1 com 2 cliques
 ├── build.ps1                  # Script principal de compilação, empacotamento e deploy
+├── jasper/                    # Fontes .jrxml migrados do JasperServer (organizados por módulo)
+│   ├── auditoria/
+│   ├── caixafx/
+│   ├── cheque/
+│   ├── cliente/
+│   ├── compras/
+│   ├── contaspagar/
+│   ├── contasreceber/
+│   ├── devolucao/
+│   ├── estoque/
+│   ├── etiqueta/
+│   ├── movimentacao/
+│   ├── plconta/
+│   └── vendas/
+├── compilar_jasper.bat        # Recompila todos os .jrxml de jasper/ gerando os .jasper em WebContent/jasper
+├── compilar_jasper.ps1        # Script PowerShell de extração e compilação dos relatórios
+├── build.bat                  # Atalho em lote para executar build.ps1 com 2 cliques
+├── build.ps1                  # Script principal de compilação, empacotamento e deploy
 ├── build/
 │   └── classes/               # Classes compiladas (mantidas para compatibilidade Eclipse)
 ├── src/                       # Códigos-fonte Java (.java) e recursos adicionais (.jasper)
@@ -55,25 +73,44 @@ d:\lojasbb\Impre/
 │   ├── inventario/            # Servlets de inventário e contagem (inventario, histinven)
 │   ├── movimentacao/          # Servlets de transferência entre lojas (recibomov)
 │   ├── produtos/              # Servlets de histórico e promoções (HistProd, Promoativo)
-│   ├── util/                  # Classes utilitárias e fábricas de conexão com banco
+│   ├── util/                  # Classes utilitárias (JasperServlet, Conexao, MigradorJasper, etc.)
 │   ├── vendas/                # Servlets de vendas, recibos e resumos (ReciboVD, ReciboGAR, etc.)
 │   └── lib/                   # JARs auxiliares em compilação (servlet-api, fonts, jasper)
 ├── WebContent/                # Raiz da aplicação Web (estrutura padrão do Tomcat)
 │   ├── META-INF/              # MANIFEST.MF
-│   ├── relatorios/            # Modelos de relatórios compilados (.jasper) organizados por módulo
-│   │   ├── compras/
-│   │   ├── Devolucoes/
-│   │   ├── etiquetas/
-│   │   ├── inventario/
-│   │   ├── movimentacao/
-│   │   ├── produtos/
-│   │   └── vendas/
+│   ├── jasper/                # Modelos .jasper compilados dos 58 relatórios do JasperServer
+│   ├── relatorios/            # Modelos de relatórios legados (.jasper)
 │   └── WEB-INF/
 │       ├── lib/               # 39 bibliotecas JAR utilizadas em runtime
 │       ├── web.xml            # Mapeamento oficial dos Servlets e URLs
 │       └── classes/           # Destino das classes compiladas (.class) em execução
 └── iReport/                   # Arquivos fontes originais do Jasper (.jrxml)
 ```
+
+---
+
+## 🚀 Rotas do JasperServer Migradas (Totalmente Transparentes)
+
+O `JasperServlet` atende em dois formatos para máxima flexibilidade:
+
+### 1. Formato 100% Compatível com JasperServer (Transparente)
+Se o seu sistema legado chamava o JasperServer pelo parâmetro `reportUnit`, basta mudar o host/porta/contexto para o `Impre`:
+```text
+http://localhost:8080/Impre/flow.html?reportUnit=/lojasbb/<modulo>/<relatorio>&param1=valor
+```
+*Exemplo:*
+`http://localhost:8080/Impre/flow.html?reportUnit=/lojasbb/vendas/recibovd&Codig=1`
+
+### 2. Formato Moderno / Direto
+```text
+http://localhost:8080/Impre/jasper/<modulo>/<relatorio>?param1=valor
+```
+*Exemplos:*
+- Recibo de Venda: `http://localhost:8080/Impre/jasper/vendas/recibovd?Codig=1`
+- Fechamento de Caixa: `http://localhost:8080/Impre/jasper/caixafx/fechamentocx?data1=01/09/2026&data2=04/09/2026`
+- Compra por Fornecedor: `http://localhost:8080/Impre/jasper/compras/CompraFornecedor`
+
+O servlet detecta o tipo de cada parâmetro (Data `dd/MM/yyyy` ou `yyyy-MM-dd`, Inteiro, BigDecimal, String) e injeta a conexão Firebird e o `SUBREPORT_DIR` automaticamente.
 
 ---
 

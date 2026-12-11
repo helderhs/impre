@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report18" language="groovy" pageWidth="283" pageHeight="42" columnWidth="283" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0">
+	<property name="ireport.zoom" value="3.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="Codig" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[select * from etiqueta where codigo=$P{Codig}]]>
+	</queryString>
+	<field name="CODIGO" class="java.lang.Integer"/>
+	<field name="CODBARRA" class="java.lang.Integer"/>
+	<field name="QTDE" class="java.lang.Integer"/>
+	<field name="CODFOR" class="java.lang.String"/>
+	<field name="ATACADO" class="java.lang.String"/>
+	<field name="TAMANHO" class="java.lang.String"/>
+	<field name="CORSIGLA" class="java.lang.String"/>
+	<field name="PRECODE" class="java.lang.String"/>
+	<field name="PRECOPOR" class="java.lang.String"/>
+	<field name="GRUPO" class="java.lang.String"/>
+	<field name="PEDRA" class="java.lang.String"/>
+	<field name="BANHO" class="java.lang.String"/>
+	<field name="SEQ" class="java.lang.Integer"/>
+	<field name="DESCONTO" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="42" splitType="Stretch">
+			<textField isBlankWhenNull="true">
+				<reportElement x="6" y="2" width="64" height="9"/>
+				<textElement>
+					<font fontName="Calibri" size="7" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{BANHO}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="6" y="9" width="64" height="9"/>
+				<textElement>
+					<font fontName="Calibri" size="7" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{PEDRA}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="5" y="19" width="54" height="16"/>
+				<textElement textAlignment="Right" rotation="None">
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{PRECOPOR}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="65" y="2" width="75" height="9"/>
+				<textElement textAlignment="Center">
+					<font fontName="Calibri" size="7" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{CODFOR}+'/'+$F{ATACADO}+'/'+$F{TAMANHO}+'/'+$F{CORSIGLA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="70" y="19" width="70" height="15"/>
+				<textElement textAlignment="Center">
+					<font fontName="Calibri" size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{CODBARRA}.toString().substring( 0, ($F{CODBARRA}.toString().length() - 2 ) )
++'-'+
+$F{CODBARRA}.toString().substring( ($F{CODBARRA}.toString().length() - 2 ), ($F{CODBARRA}.toString().length()  )  )
++ $F{DESCONTO}]]></textFieldExpression>
+			</textField>
+			<textField pattern="#,##0.00">
+				<reportElement x="5" y="15" width="54" height="12"/>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None">
+					<font fontName="Calibri" size="7" isBold="true"/>
+				</textElement>
+				<textFieldExpression class="java.lang.String"><![CDATA[$F{PRECODE}]]></textFieldExpression>
+			</textField>
+			<componentElement>
+				<reportElement positionType="Float" x="65" y="11" width="81" height="16"/>
+				<jr:barbecue xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" type="Code128C" drawText="false" checksumRequired="false" barHeight="30">
+					<jr:codeExpression><![CDATA[$F{CODBARRA}.intValue()]]></jr:codeExpression>
+				</jr:barbecue>
+			</componentElement>
+		</band>
+	</detail>
+</jasperReport>
